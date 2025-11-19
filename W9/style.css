@@ -1,0 +1,38 @@
+@charset "utf-8";
+.container header nav {
+    background-color: #000000;
+    background-image: -webkit-linear-gradient(270deg,rgba(255,255,255,1.00) 0%,rgba(255,69,0,1.00) 100%);
+    background-image: -moz-linear-gradient(270deg,rgba(255,255,255,1.00) 0%,rgba(255,69,0,1.00) 100%);
+    background-image: -o-linear-gradient(270deg,rgba(255,255,255,1.00) 0%,rgba(255,69,0,1.00) 100%);
+    background-image: linear-gradient(180deg,rgba(255,255,255,1.00) 0%,rgba(255,69,0,1.00) 100%);
+}
+.container header {
+    background-image: -webkit-linear-gradient(270deg,rgba(255,255,255,1.00) 0%,rgba(255,0,0,1.00) 100%);
+    background-image: -moz-linear-gradient(270deg,rgba(255,255,255,1.00) 0%,rgba(255,0,0,1.00) 100%);
+    background-image: -o-linear-gradient(270deg,rgba(255,255,255,1.00) 0%,rgba(255,0,0,1.00) 100%);
+    background-image: linear-gradient(180deg,rgba(255,255,255,1.00) 0%,rgba(255,0,0,1.00) 100%);
+}
+.container #hero {
+    background-image: url(images/bread.jpg);
+}
+.container #about {
+    background-image: -webkit-linear-gradient(270deg,rgba(245,222,179,1.00) 0%,rgba(233,156,64,1.00) 33.51%,rgba(245,207,167,1.00) 45.60%,rgba(255,0,0,1.00) 100%);
+    background-image: -moz-linear-gradient(270deg,rgba(245,222,179,1.00) 0%,rgba(233,156,64,1.00) 33.51%,rgba(245,207,167,1.00) 45.60%,rgba(255,0,0,1.00) 100%);
+    background-image: -o-linear-gradient(270deg,rgba(245,222,179,1.00) 0%,rgba(233,156,64,1.00) 33.51%,rgba(245,207,167,1.00) 45.60%,rgba(255,0,0,1.00) 100%);
+    background-image: linear-gradient(180deg,rgba(245,222,179,1.00) 0%,rgba(233,156,64,1.00) 33.51%,rgba(245,207,167,1.00) 45.60%,rgba(255,0,0,1.00) 100%);
+}
+.container .banner {
+    background-image: url(images/bread.jpg);
+}
+.container #contact {
+    background-image: url(images/bread.jpg), -webkit-linear-gradient(270deg,rgba(245,222,179,1.00) 0%,rgba(255,0,0,1.00) 100%);
+    background-image: url(images/bread.jpg), -moz-linear-gradient(270deg,rgba(245,222,179,1.00) 0%,rgba(255,0,0,1.00) 100%);
+    background-image: url(images/bread.jpg), -o-linear-gradient(270deg,rgba(245,222,179,1.00) 0%,rgba(255,0,0,1.00) 100%);
+    background-image: url(images/bread.jpg), linear-gradient(180deg,rgba(245,222,179,1.00) 0%,rgba(255,0,0,1.00) 100%);
+}
+.container .copyright {
+    background-image: -webkit-linear-gradient(270deg,rgba(200,140,26,1.00) 0%,rgba(255,0,0,1.00) 100%), url(url);
+    background-image: -moz-linear-gradient(270deg,rgba(200,140,26,1.00) 0%,rgba(255,0,0,1.00) 100%), url(url);
+    background-image: -o-linear-gradient(270deg,rgba(200,140,26,1.00) 0%,rgba(255,0,0,1.00) 100%), url(url);
+    background-image: linear-gradient(180deg,rgba(200,140,26,1.00) 0%,rgba(255,0,0,1.00) 100%), url(url);
+}
